@@ -4,7 +4,7 @@ Homepage: https://github.com/virtualmin/virtualmin-stack-meta
 Standards-Version: 4.6.2
 
 Package: virtualmin-lamp-stack-minimal
-Version: 8.2.1
+Version: 8.4.0
 Maintainer: Ilia Ross <ilia@virtualmin.com>
 Uploaders: Joe Cooper <joe@virtualmin.com>
 Depends: virtualmin-core (>= 8.0.0), apache2
